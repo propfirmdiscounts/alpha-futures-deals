@@ -1,5 +1,45 @@
 [
   {
+    "deal_id": 13514,
+    "title": "Buy 1 Get 1 Free + 50% Off the 25K Direct",
+    "offer_type": "coupon",
+    "discount_value": "50%",
+    "scope": [
+      "$25K Direct Plan"
+    ],
+    "date_published": "2026-11-28",
+    "date_exp": "Limited time",
+    "event": "Black Friday",
+    "last_verified": "2026-11-28",
+    "post_url": "https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-50-off-25k-direct-2/",
+    "prop_firm": "Alpha Futures",
+    "prop_firm_slug": "alpha-futures",
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/alpha-futures/"
+  },
+  {
+    "deal_id": 13513,
+    "title": "Buy 1 Get 1 Free + 40% Off the 25K Zero Plan",
+    "offer_type": "coupon",
+    "discount_value": "40%",
+    "scope": [
+      "$25K Zero Plan"
+    ],
+    "date_published": "2026-11-28",
+    "date_exp": "Limited time",
+    "event": "Black Friday",
+    "last_verified": "2026-11-28",
+    "post_url": "https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-40-off-25k-zero-2/",
+    "prop_firm": "Alpha Futures",
+    "prop_firm_slug": "alpha-futures",
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/alpha-futures/"
+  },
+  {
     "deal_id": 13421,
     "title": "BOGO + 50% Off 25K Direct",
     "offer_type": "coupon",
