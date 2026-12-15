@@ -12,7 +12,7 @@ Alpha Futures has no standing discount code. Its offers are campaigns, each with
 ## Latest Alpha Futures deal: All Account Plans at 40% Off This December
 
 - Published: 2026-12-02
-- Offer ends: Limited time
+- Offer ends: Ended
 - Offer: 40% off
 - Scope: All Account Plans
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
@@ -26,7 +26,7 @@ Alpha Futures has no standing discount code. Its offers are campaigns, and each 
 
 **How much is the current Alpha Futures deal?**
 
-**All Account Plans at 40% Off This December** — published 2026-12-02. Offer ends: Limited time. The offer is 40% off.
+**All Account Plans at 40% Off This December** — published 2026-12-02. Offer ends: Ended. The offer is 40% off.
 
 ---
 
@@ -38,7 +38,7 @@ Total deals tracked: **41**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-02 | Alpha Futures: All Account Plans at 40% Off This December | 40% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-40-off-all-account-plans-december/) |
+| 2026-12-02 | Alpha Futures: All Account Plans at 40% Off This December | 40% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-40-off-all-account-plans-december/) |
 | 2026-11-28 | Alpha Futures: Buy 1 Get 1 Free + 50% Off the 25K Direct | 50% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-50-off-25k-direct-2/) |
 | 2026-11-28 | Alpha Futures: Buy 1 Get 1 Free + 40% Off the 25K Zero Plan | 40% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-40-off-25k-zero-2/) |
 | 2026-11-22 | Alpha Futures: BOGO + 50% Off 25K Direct | 50% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-50-off-25k-direct/) |
