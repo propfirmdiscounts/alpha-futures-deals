@@ -1,23 +1,23 @@
 # Alpha Futures Discount Code, Deals History & Dataset
 
-Alpha Futures has no standing discount code. Its offers are campaigns, each with its own code, which the deal page shows — the newest is "$25K Direct Entry At 50% Off".
+Alpha Futures has no standing discount code. Its offers are campaigns, each with its own code, which the deal page shows — the newest is "$25K Direct 50% Off Second Account Christmas".
 
 - Code: none — Alpha Futures runs no standing discount code
 - Discounts: each offer is a campaign with its own code, stated on its deal page
-- Last deal published: 2026-12-16
+- Last deal published: 2026-12-19
 - GitHub repository: [Alpha Futures Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/alpha-futures-deals)
 - Firm page: [Alpha Futures Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/alpha-futures/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 
-## Latest Alpha Futures deal: $25K Direct Entry At 50% Off
+## Latest Alpha Futures deal: $25K Direct 50% Off Second Account Christmas
 
-- Published: 2026-12-16
+- Published: 2026-12-19
 - Offer ends: 2026-12-20
 - Offer: 50% off
 - Event: Christmas
-- Scope: $25,000 Direct Plan
+- Scope: $25K Direct, Second Account Included
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [Alpha Futures Deal Page](https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-bogo-50-off-25k-direct-christmas/)
+- Deal page: [Alpha Futures Deal Page](https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-25k-direct-50-off-christmas-bogo/)
 
 ## Alpha Futures Discount Code & Deals History FAQ
 
@@ -27,18 +27,19 @@ Alpha Futures has no standing discount code. Its offers are campaigns, and each 
 
 **How much is the current Alpha Futures deal?**
 
-**$25K Direct Entry At 50% Off** — published 2026-12-16. Offer ends: 2026-12-20. The offer is 50% off.
+**$25K Direct 50% Off Second Account Christmas** — published 2026-12-19. Offer ends: 2026-12-20. The offer is 50% off.
 
 ---
 
 ## Alpha Futures Deals History
 
-Total deals tracked: **42**
+Total deals tracked: **43**
 
-### 2026 (27 deals)
+### 2026 (28 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-19 | Alpha Futures: $25K Direct 50% Off Second Account Christmas | 50% off | 2026-12-20 | Christmas | [View Deal](https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-25k-direct-50-off-christmas-bogo/) |
 | 2026-12-16 | Alpha Futures: $25K Direct Entry At 50% Off | 50% off | 2026-12-20 | Christmas | [View Deal](https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-bogo-50-off-25k-direct-christmas/) |
 | 2026-12-02 | Alpha Futures: All Account Plans at 40% Off This December | 40% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-40-off-all-account-plans-december/) |
 | 2026-11-28 | Alpha Futures: Buy 1 Get 1 Free + 50% Off the 25K Direct | 50% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-black-friday-bogo-50-off-25k-direct-2/) |

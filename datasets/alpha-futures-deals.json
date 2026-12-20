@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13942,
+    "title": "$25K Direct 50% Off Second Account Christmas",
+    "offer_type": "coupon",
+    "discount_value": "50%",
+    "scope": [
+      "$25K Direct, Second Account Included"
+    ],
+    "date_published": "2026-12-19",
+    "date_exp": "2026-12-20",
+    "event": "Christmas",
+    "last_verified": "2026-12-19",
+    "post_url": "https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-25k-direct-50-off-christmas-bogo/",
+    "prop_firm": "Alpha Futures",
+    "prop_firm_slug": "alpha-futures",
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/alpha-futures/"
+  },
+  {
     "deal_id": 13877,
     "title": "$25K Direct Entry At 50% Off",
     "offer_type": "coupon",
