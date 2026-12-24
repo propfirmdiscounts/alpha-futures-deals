@@ -1,5 +1,65 @@
 [
   {
+    "deal_id": 14191,
+    "title": "Christmas BOGO, 25K Direct Second Free",
+    "offer_type": "coupon",
+    "discount_value": "Buy 1 Get 1 Free",
+    "scope": [
+      "25K Direct Account, Christmas Bogo"
+    ],
+    "date_published": "2026-12-24",
+    "date_exp": "2026-12-26",
+    "event": "Christmas",
+    "last_verified": "2026-12-24",
+    "post_url": "https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-christmas-bogo-25k-direct/",
+    "prop_firm": "Alpha Futures",
+    "prop_firm_slug": "alpha-futures",
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/alpha-futures/"
+  },
+  {
+    "deal_id": 14190,
+    "title": "Christmas BOGO, 25K Zero Second Free",
+    "offer_type": "coupon",
+    "discount_value": "Buy 1 Get 1 Free",
+    "scope": [
+      "25K Zero Account, Christmas Bogo"
+    ],
+    "date_published": "2026-12-24",
+    "date_exp": "2026-12-26",
+    "event": "Christmas",
+    "last_verified": "2026-12-24",
+    "post_url": "https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-christmas-bogo-25k-zero-2/",
+    "prop_firm": "Alpha Futures",
+    "prop_firm_slug": "alpha-futures",
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/alpha-futures/"
+  },
+  {
+    "deal_id": 14189,
+    "title": "Christmas BOGO, 25K Zero Second Free",
+    "offer_type": "coupon",
+    "discount_value": "Buy 1 Get 1 Free",
+    "scope": [
+      "25K Zero Account, Christmas Bogo"
+    ],
+    "date_published": "2026-12-24",
+    "date_exp": "2026-12-26",
+    "event": "Christmas",
+    "last_verified": "2026-12-24",
+    "post_url": "https://propfirmdiscount.com/deals/alpha-futures/alpha-futures-christmas-bogo-25k-zero/",
+    "prop_firm": "Alpha Futures",
+    "prop_firm_slug": "alpha-futures",
+    "standing_code": null,
+    "standing_discount": null,
+    "activation_link": "",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/alpha-futures/"
+  },
+  {
     "deal_id": 13942,
     "title": "$25K Direct 50% Off Second Account Christmas",
     "offer_type": "coupon",
